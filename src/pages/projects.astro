@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { projects } from '../data/site';
+---
+<Base title="プロジェクト — 7th Code.">
+  <h1>プロジェクト</h1>
+  <ul>
+    {projects.map((p) => (
+      <li>
+        <a href={p.url}>{p.name}</a>
+        <div class="desc">{p.desc}</div>
+      </li>
+    ))}
+  </ul>
+</Base>

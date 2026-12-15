@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles } from '../data/site';
+const recent = articles.flatMap((g) => g.items).slice(0, 5);
+---
+<Base title="7th Code.">
+  <h1>7th Code.</h1>
+  <p>織田美樹男。プログラマー／ソフトウェアエンジニア。</p>
+  <p>
+    作る、測る、外に出す。ローカルLLM、認証とセキュリティ、写真。
+    ここは記録と目次の玄関で、記事の正本へのリンクを置く。
+  </p>
+
+  <h2>最近の記事</h2>
+  <ul>
+    {recent.map((a) => (
+      <li><a href={a.url}>{a.title}</a><span class="source">{a.source}</span></li>
+    ))}
+  </ul>
+  <p style="margin-top:1.5rem"><a href="/articles/">記事一覧へ</a></p>
+</Base>

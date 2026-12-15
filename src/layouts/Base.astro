@@ -1,0 +1,54 @@
+---
+interface Props { title: string; description?: string }
+const { title, description = '7th Code. — 織田美樹男の記録と目次。' } = Astro.props;
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <style>
+      :root { --ink: #1c1e20; --muted: #6b7075; --line: #e3e1dc; --bg: #faf9f6; --accent: #8a3324; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink);
+        font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+        line-height: 1.9; letter-spacing: 0.02em; }
+      .wrap { max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
+      header { display: flex; justify-content: space-between; align-items: baseline;
+        border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 3.5rem; }
+      .brand { font-size: 1.05rem; letter-spacing: 0.18em; text-decoration: none; color: var(--ink); }
+      nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; }
+      nav a:hover { color: var(--accent); }
+      h1 { font-size: 1.9rem; font-weight: 500; letter-spacing: 0.08em; margin: 0 0 1.5rem; }
+      h2 { font-size: 1rem; font-weight: 500; letter-spacing: 0.2em; color: var(--muted);
+        margin: 3rem 0 1rem; }
+      p { margin: 0 0 1.25rem; }
+      ul { list-style: none; padding: 0; margin: 0; }
+      li { padding: 0.85rem 0; border-bottom: 1px solid var(--line); }
+      li a { color: var(--ink); text-decoration: none; }
+      li a:hover { color: var(--accent); }
+      .source { color: var(--muted); font-size: 0.8rem; margin-left: 0.75rem; letter-spacing: 0.1em; }
+      .desc { color: var(--muted); font-size: 0.92rem; margin-top: 0.2rem; }
+      footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+        color: var(--muted); font-size: 0.85rem; }
+      footer a { color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/">7th Code.</a>
+        <nav>
+          <a href="/articles/">記事</a>
+          <a href="/projects/">プロジェクト</a>
+        </nav>
+      </header>
+      <main><slot /></main>
+      <footer>
+        織田美樹男（ODA Mikio）— <a href="https://github.com/7thCode">GitHub</a>
+      </footer>
+    </div>
+  </body>
+</html>

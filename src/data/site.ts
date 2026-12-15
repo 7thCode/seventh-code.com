@@ -1,0 +1,33 @@
+export const articles = [
+  {
+    group: 'Assistant連載',
+    items: [
+      { title: '実験だったLLMルーターを、毎日使うアプリにした（1）—— Assistantという製品', url: 'https://zenn.dev/7thcode/articles/bb70d67a898a92', source: 'Zenn' },
+      { title: '（2）—— 判定は二段構えにする', url: 'https://zenn.dev/7thcode/articles/fe0b6f362c995c', source: 'Zenn' },
+      { title: '（3）—— 測ったら全部クラウドに逃げた', url: 'https://zenn.dev/7thcode/articles/c5ac169d49e730', source: 'Zenn' },
+      { title: '（4）—— 判定役は、大きさより性格で選ぶ', url: 'https://zenn.dev/7thcode/articles/0484db93a728bb', source: 'Zenn' },
+    ],
+  },
+  {
+    group: '作って、測る',
+    items: [
+      { title: '辞書を持たない形態素解析を測る', url: 'https://zenn.dev/7thcode/articles/695fb44f4e25af', source: 'Zenn' },
+      { title: '純正現像に寸分違わず合わせる', url: 'https://zenn.dev/7thcode/articles/b1224102516a5d', source: 'Zenn' },
+      { title: '自分の建築写真3枚と自分の曲で、半日で冬のMVを作って応募した', url: 'https://note.com/ima11jihan/n/n9aa377100467', source: 'note' },
+    ],
+  },
+  {
+    group: '随想',
+    items: [
+      { title: 'GitHubにプロンプトを置く時代', url: 'https://www.tumblr.com/7thcode/836027529376743424/github%E3%81%AB%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%92%E7%BD%AE%E3%81%8F%E6%99%82%E4%BB%A3', source: 'Tumblr' },
+    ],
+  },
+];
+
+export const projects = [
+  { name: 'giter', desc: 'Rust / Tauri / Svelte の Git GUI。', url: 'https://github.com/7thCode/giter' },
+  { name: 'mdview', desc: 'Markdownビューア。', url: 'https://github.com/7thCode/mdview' },
+  { name: 'x3tif', desc: 'Sigma X3F RAWを16bit TIFFへ変換する。純正現像への画素単位一致を目指す。', url: 'https://github.com/7thCode/x3tif' },
+  { name: 'morpho', desc: 'Go製・依存ゼロの日本語形態素解析。文字種境界とHMM。', url: 'https://github.com/7thCode/morpho' },
+  { name: 'Assistant', desc: 'ローカルLLMとクラウドを振り分ける、毎日使うLLMルーター。', url: 'https://github.com/7thCode/Assistant' },
+];

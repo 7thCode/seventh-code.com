@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles } from '../data/site';
+---
+<Base title="記事 — 7th Code.">
+  <h1>記事</h1>
+  {articles.map((group) => (
+    <>
+      <h2>{group.group}</h2>
+      <ul>
+        {group.items.map((a) => (
+          <li><a href={a.url}>{a.title}</a><span class="source">{a.source}</span></li>
+        ))}
+      </ul>
+    </>
+  ))}
+</Base>
