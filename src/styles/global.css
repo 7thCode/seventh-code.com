@@ -78,8 +78,9 @@ ul {
   padding: 0 var(--gutter);
 }
 
-.read {
-  max-width: var(--w-read);
+/* 読み幅。左端は広い面（.wrap）とそろえたまま、中身だけ 760px に収める */
+.read > * {
+  max-width: calc(var(--w-read) - 2 * var(--gutter));
 }
 
 .muted {
