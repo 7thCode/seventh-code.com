@@ -3,13 +3,20 @@ import Base from '../layouts/Base.astro';
 import { projects } from '../data/site';
 ---
 <Base title="プロジェクト — 7th Code.">
-  <h1>プロジェクト</h1>
-  <ul>
-    {projects.map((p) => (
-      <li>
-        <a href={p.url}>{p.name}</a>
-        <div class="desc">{p.desc}</div>
-      </li>
-    ))}
-  </ul>
+  <div class="wrap page-head">
+    <p class="eyebrow">Projects</p>
+    <h1 class="page-title">プロジェクト</h1>
+  </div>
+  <section>
+    <div class="wrap">
+      <div class="grid">
+        {projects.map((p) => (
+          <a class="card" href={p.url}>
+            <span class="name">{p.name}</span>
+            <span class="desc">{p.desc}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
 </Base>

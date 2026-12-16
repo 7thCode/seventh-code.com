@@ -3,15 +3,22 @@ import Base from '../layouts/Base.astro';
 import { articles } from '../data/site';
 ---
 <Base title="記事 — 7th Code.">
-  <h1>記事</h1>
-  {articles.map((group) => (
-    <>
-      <h2>{group.group}</h2>
-      <ul>
-        {group.items.map((a) => (
-          <li><a href={a.url}>{a.title}</a><span class="source">{a.source}</span></li>
-        ))}
-      </ul>
-    </>
-  ))}
+  <div class="wrap read page-head">
+    <p class="eyebrow">Articles</p>
+    <h1 class="page-title">記事</h1>
+  </div>
+  <section>
+    <div class="wrap read">
+      {articles.map((group) => (
+        <div class="group">
+          <h2>{group.group}</h2>
+          <ul class="list">
+            {group.items.map((a) => (
+              <li><a href={a.url}><span class="title">{a.title}</span><span class="chip">{a.source}</span></a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
 </Base>
