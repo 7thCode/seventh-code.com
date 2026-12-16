@@ -37,9 +37,9 @@ export const articles = [
 ];
 
 export const projects = [
-  { name: 'mdview', desc: 'Markdownビューア。', url: 'https://github.com/7thCode/mdview' },
-  { name: 'x3tif', desc: 'Sigma X3F RAWを16bit TIFFへ変換する。純正現像への画素単位一致を目指す。', url: 'https://github.com/7thCode/x3tif' },
-  { name: 'morpho', desc: 'Go製・依存ゼロの日本語形態素解析。文字種境界とHMM。', url: 'https://github.com/7thCode/morpho' },
-  { name: 'Assistant', desc: 'ローカルLLMとクラウドを振り分ける、毎日使うLLMルーター。', url: 'https://github.com/7thCode/Assistant' },
-  { name: 'hugging-loader', desc: 'Hugging FaceからGGUFモデルを探してダウンロードする、llama.cpp向けのデスクトップアプリ。', url: 'https://github.com/7thCode/hugging-loader' },
+  { name: 'mdview', desc: 'Markdownビューア。', url: 'https://7thcode.github.io/mdview/' },
+  { name: 'x3tif', desc: 'Sigma X3F RAWを16bit TIFFへ変換する。純正現像への画素単位一致を目指す。', url: 'https://7thcode.github.io/x3tif/' },
+  { name: 'morpho', desc: 'Go製・依存ゼロの日本語形態素解析。文字種境界とHMM。', url: 'https://7thcode.github.io/Morpho/' },
+  { name: 'Assistant', desc: 'ローカルLLMとクラウドを振り分ける、毎日使うLLMルーター。', url: 'https://7thcode.github.io/Assistant/' },
+  { name: 'hugging-loader', desc: 'Hugging FaceからGGUFモデルを探してダウンロードする、llama.cpp向けのデスクトップアプリ。', url: 'https://7thcode.github.io/hugging-loader/' },
 ];
