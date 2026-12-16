@@ -1,3 +1,14 @@
+export const links = [
+  { name: 'GitHub', desc: '7thCode — コードの倉庫', url: 'https://github.com/7thCode' },
+  { name: 'Zenn', desc: '7thcode — 作って、測る、記事にする', url: 'https://zenn.dev/7thcode' },
+  { name: 'Tumblr「7th Code.」', desc: '@7thcode — 短い随想', url: 'https://www.tumblr.com/7thcode' },
+  { name: 'Tumblr「静寂の彩」', desc: '@tumblagrams — 風景と自然の写真', url: 'https://www.tumblr.com/tumblagrams' },
+  { name: 'note', desc: 'ima11jihan — メイキングと一般向け', url: 'https://note.com/ima11jihan' },
+  { name: 'Instagram', desc: '@ima11jihan — 神戸・京都・大阪の建築写真', url: 'https://www.instagram.com/ima11jihan/' },
+  { name: 'X', desc: '@ima11jihan', url: 'https://x.com/ima11jihan' },
+  { name: 'カクヨム', desc: '小説『春日QXの義務』', url: 'https://kakuyomu.jp/works/2912051600184620924' },
+];
+
 export const articles = [
   {
     group: 'Assistant連載',
@@ -20,6 +31,7 @@ export const articles = [
     group: '随想',
     items: [
       { title: 'GitHubにプロンプトを置く時代', url: 'https://www.tumblr.com/7thcode/836027529376743424/github%E3%81%AB%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%92%E7%BD%AE%E3%81%8F%E6%99%82%E4%BB%A3', source: 'Tumblr' },
+      { title: '戦前回帰の兆候が見えない', url: 'https://www.tumblr.com/7thcode/836040738870558720', source: 'Tumblr' },
     ],
   },
 ];

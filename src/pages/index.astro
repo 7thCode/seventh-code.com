@@ -1,15 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
-import { articles } from '../data/site';
+import { articles, links, projects } from '../data/site';
 const recent = articles.flatMap((g) => g.items).slice(0, 5);
 ---
 <Base title="7th Code.">
-  <h1>7th Code.</h1>
+  <div class="hero">
+    <img src="/hero.jpg" alt="夜の高架下" />
+    <div class="cap">
+      <h1>7th Code.</h1>
+      <div class="sub">作る、測る、外に出す。</div>
+    </div>
+  </div>
+
   <p>織田美樹男。プログラマー／ソフトウェアエンジニア。</p>
   <p>
-    作る、測る、外に出す。ローカルLLM、認証とセキュリティ、写真。
+    ローカルLLM、認証とセキュリティ、写真。
     ここは記録と目次の玄関で、記事の正本へのリンクを置く。
   </p>
+
+  <h2>LINKS</h2>
+  <div class="grid">
+    {links.map((l) => (
+      <a class="card" href={l.url}>
+        <div class="name">{l.name}</div>
+        <div class="desc">{l.desc}</div>
+      </a>
+    ))}
+  </div>
 
   <h2>最近の記事</h2>
   <ul>
@@ -18,4 +35,14 @@ const recent = articles.flatMap((g) => g.items).slice(0, 5);
     ))}
   </ul>
   <p style="margin-top:1.5rem"><a href="/articles/">記事一覧へ</a></p>
+
+  <h2>プロジェクト</h2>
+  <div class="grid">
+    {projects.map((p) => (
+      <a class="card" href={p.url}>
+        <div class="name">{p.name}</div>
+        <div class="desc">{p.desc}</div>
+      </a>
+    ))}
+  </div>
 </Base>
