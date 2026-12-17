@@ -32,6 +32,7 @@ export const articles = [
     items: [
       { title: 'GitHubにプロンプトを置く時代', url: 'https://www.tumblr.com/7thcode/836027529376743424/github%E3%81%AB%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%92%E7%BD%AE%E3%81%8F%E6%99%82%E4%BB%A3', source: 'Tumblr' },
       { title: '戦前回帰の兆候が見えない', url: 'https://www.tumblr.com/7thcode/836040738870558720', source: 'Tumblr' },
+      { title: '知能爆発より、トークンの置き場所', url: 'https://www.tumblr.com/7thcode/836206004977942528/%E7%9F%A5%E8%83%BD%E7%88%86%E7%99%BA%E3%82%88%E3%82%8A%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E7%BD%AE%E3%81%8D%E5%A0%B4%E6%89%80', source: 'Tumblr' },
     ],
   },
 ];
