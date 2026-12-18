@@ -7,7 +7,7 @@ export const links = [
   { name: 'Instagram', desc: '@ima11jihan — 神戸・京都・大阪の建築写真', url: 'https://www.instagram.com/ima11jihan/' },
   { name: 'X', desc: '@ima11jihan', url: 'https://x.com/ima11jihan' },
   { name: 'カクヨム', desc: '小説『春日QXの義務』', url: 'https://kakuyomu.jp/works/2912051600184620924' },
-  { name: '侵害を入口で引く', desc: 'breach.seventh-code.com — 手法からCVE・CVSS・KEVを引く記録', url: 'https://breach.seventh-code.com/' },
+  { name: 'セキュリティ侵害事例チェッカー', desc: 'breach.seventh-code.com — 手法からCVE・CVSS・KEVを引く記録', url: 'https://breach.seventh-code.com/' },
 ];
 
 export const articles = [
