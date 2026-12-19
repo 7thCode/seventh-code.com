@@ -8,6 +8,7 @@ export const links = [
   { name: 'X', desc: '@ima11jihan', url: 'https://x.com/ima11jihan' },
   { name: 'カクヨム', desc: '小説『春日QXの義務』', url: 'https://kakuyomu.jp/works/2912051600184620924' },
   { name: 'セキュリティ侵害事例チェッカー', desc: 'breach.seventh-code.com — 手法からCVE・CVSS・KEVを引く記録', url: 'https://breach.seventh-code.com/' },
+  { name: 'YouTube「VOXI Lab X」', desc: 'ソフトウェア業界の最新トピックをエンジニア視点で解説', url: 'https://www.youtube.com/channel/UC19nzaHGvHdH1A3ynw3nUxg' },
 ];
 
 export const articles = [
