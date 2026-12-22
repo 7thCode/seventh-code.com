@@ -2,7 +2,7 @@
 import '../styles/global.css';
 
 interface Props { title: string; description?: string }
-const { title, description = '7th Code. — 織田美樹男の記録と目次。' } = Astro.props;
+const { title, description = '7th Code. — 7thCodeの記録と目次。' } = Astro.props;
 
 const path = Astro.url.pathname;
 const nav = [
@@ -39,7 +39,7 @@ const isCurrent = (href: string) => (path.startsWith(href) ? 'page' : undefined)
     <main><slot /></main>
     <footer class="site-footer">
       <div class="wrap">
-        <span>織田美樹男（ODA Mikio）</span>
+        <span>7thCode</span>
         <nav aria-label="フッター">
           {nav.map((n) => <a href={n.href}>{n.label}</a>)}
           <a href="https://github.com/7thCode">GitHub</a>
